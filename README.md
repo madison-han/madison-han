@@ -22,6 +22,59 @@
 <hr>
 
 
+<!-- 
+### Stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-0d1117?style=flat&logo=python&logoColor=3776AB)
+![C](https://img.shields.io/badge/C-0d1117?style=flat&logo=c&logoColor=A8B9CC)
+![C++](https://img.shields.io/badge/C++-0d1117?style=flat&logo=cplusplus&logoColor=00599C)
+![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=flat&logo=typescript&logoColor=3178C6)
+![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=flat&logo=javascript&logoColor=F7DF1E)
+![SQL](https://img.shields.io/badge/SQL-0d1117?style=flat&logo=postgresql&logoColor=4169E1)
+![R](https://img.shields.io/badge/R-0d1117?style=flat&logo=r&logoColor=276DC3)
+![Bash](https://img.shields.io/badge/Bash-0d1117?style=flat&logo=gnubash&logoColor=4EAA25)
+
+**ML / Data**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-0d1117?style=flat&logo=pytorch&logoColor=EE4C2C)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-0d1117?style=flat&logo=tensorflow&logoColor=FF6F00)
+![NumPy](https://img.shields.io/badge/NumPy-0d1117?style=flat&logo=numpy&logoColor=013243)
+![Pandas](https://img.shields.io/badge/Pandas-0d1117?style=flat&logo=pandas&logoColor=150458)
+![PySpark](https://img.shields.io/badge/PySpark-0d1117?style=flat&logo=apachespark&logoColor=E25A1C)
+![LangChain](https://img.shields.io/badge/LangChain-0d1117?style=flat&logo=langchain&logoColor=1C3C3C)
+![CUDA](https://img.shields.io/badge/CUDA-0d1117?style=flat&logo=nvidia&logoColor=76B900)
+![spaCy](https://img.shields.io/badge/spaCy-0d1117?style=flat&logo=spacy&logoColor=09A3D5)
+
+**Web**
+
+![React](https://img.shields.io/badge/React-0d1117?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=flat&logo=nextdotjs&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-0d1117?style=flat&logo=tailwindcss&logoColor=06B6D4)
+![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=flat&logo=fastapi&logoColor=009688)
+![Flask](https://img.shields.io/badge/Flask-0d1117?style=flat&logo=flask&logoColor=white)
+![Django](https://img.shields.io/badge/Django-0d1117?style=flat&logo=django&logoColor=092E20)
+
+**Cloud / Infra**
+
+![AWS](https://img.shields.io/badge/AWS-0d1117?style=flat&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI0ZGOTkwMCI+PHBhdGggZD0iTTEuNiAxMS4yYzIuOSAyLjEgNy4yIDIuNiAxMC42IDEuMy41LS4yLjkuMy40LjZDOS43IDE1IDUuNCAxNSAyIDEzYy0uMy0uMi0uNy0uNC0uNC0uN3YtMS4xem0xMC4yLTEuMmMtLjMtLjQtMi0uMi0yLjggMC0uMiAwLS4zLS4yLS4xLS4zIDEuNC0xIDMuNi0uNyAzLjktLjQuMy4zLS4xIDIuNi0xLjQgMy42LS4yLjItLjQuMS0uMy0uMS4zLS43LjktMi4zLjctMi44eiIvPjxwYXRoIGQ9Ik02LjQgNy40YzAtLjUuMy0uOS42LS45cy43LjQuNy45LS4zLjktLjcuOS0uNi0uNC0uNi0uOXptLTIuOC40YzAtLjUuMi0uOS42LS45LjMgMCAuNi40LjYuOXMtLjMuOS0uNi45Yy0uNCAwLS42LS40LS42LS45em01LjIuMWMwLS41LjMtLjkuNi0uOS40IDAgLjcuNC43LjlzLS4zLjktLjcuOWMtLjMgMC0uNi0uNC0uNi0uOXoiLz48L3N2Zz4=)
+![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat&logo=docker&logoColor=2496ED)
+![Supabase](https://img.shields.io/badge/Supabase-0d1117?style=flat&logo=supabase&logoColor=3FCF8E)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=flat&logo=postgresql&logoColor=4169E1)
+![MongoDB](https://img.shields.io/badge/MongoDB-0d1117?style=flat&logo=mongodb&logoColor=47A248)
+![Azure](https://img.shields.io/badge/Azure-0d1117?style=flat&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iIzAwNzhENCI+PHBhdGggZD0iTTcuMyAyTDMgMTJoMi40TDkuOCAyem0tMSA2bC0zIDZoOS40eiIvPjwvc3ZnPg==)
+
+**Tools**
+
+![Linux](https://img.shields.io/badge/Linux-0d1117?style=flat&logo=linux&logoColor=FCC624)
+![Git](https://img.shields.io/badge/Git-0d1117?style=flat&logo=git&logoColor=F05032)
+![Vim](https://img.shields.io/badge/Vim-0d1117?style=flat&logo=vim&logoColor=019733)
+![LaTeX](https://img.shields.io/badge/LaTeX-0d1117?style=flat&logo=latex&logoColor=008080)
+
+---
+-->
+
 <h3 align="left">Programming Languages<h3>
 <p align="left">
     <a href="#"><img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"></a>
