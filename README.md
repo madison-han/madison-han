@@ -91,6 +91,20 @@
 </p>
 
 
+<!-- **Languages**
+
+[![SkillIcons](https://skillicons.dev/icons?i=c,cpp,python,js,ts,java,csharp,tailwind,html,css)](https://skillicons.dev)
+
+**Frameworks & Libraries**
+
+[![SkillIcons](https://skillicons.dev/icons?i=react,graphql,nextjs,vue,git,github,expo)](https://skillicons.dev)
+
+**IDEs & Tools**
+
+[![SkillIcons](https://skillicons.dev/icons?i=git,github,vscode,vs,vercel,azure,neovim,supabase,claude,openai)](https://skillicons.dev)
+
+-->
+
 <h3 align="left">Software and Tools<h3>
 <p align="left">
     <a href="#"><img alt="Git" src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white"></a>
